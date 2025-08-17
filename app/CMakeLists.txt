@@ -13,6 +13,3 @@ target_include_directories(${TARGET_NAME} PUBLIC
 )
 
 set_cxx_project_standards(${TARGET_NAME} 20 FALSE)
-appen_shared_lib_prefix_path(${TARGET_NAME})
-
-install(TARGETS ${TARGET_NAME} RUNTIME DESTINATION "${CMAKE_INSTALL_PREFIX}/bin")

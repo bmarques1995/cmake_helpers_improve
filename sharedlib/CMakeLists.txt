@@ -27,4 +27,4 @@ target_installation_behaviour(
 	PROJECT_NAME ${PROJECT_NAME}
 	NAMESPACE "SampleLib"
 	HEADER_INPUT ${CMAKE_CURRENT_SOURCE_DIR}/src/
-	HEADER_OUTPUT ./include/SampleLib)
+	HEADER_OUTPUT include/SampleLib)

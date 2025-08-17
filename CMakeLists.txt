@@ -12,6 +12,8 @@ set(CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake_helpers")
 include(dep_tracer)
 include(target_destination)
 
+append_rpath()
+
 # Add subdirectories
 add_subdirectory(sharedlib)
 add_subdirectory(app)
